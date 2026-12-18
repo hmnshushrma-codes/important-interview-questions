@@ -1,0 +1,19 @@
+{
+  "name": "important-interview-questions",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Timed DSA practice with tests",
+  "engines": {
+    "node": ">=22.6"
+  },
+  "scripts": {
+    "test": "node scripts/test.mjs",
+    "check": "node scripts/test.mjs --answers",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.8.0"
+  }
+}
